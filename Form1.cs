@@ -141,5 +141,10 @@ namespace PR_18
         {
             Close();
         }
+        
+        private void программаРасчетыToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            btnMath_Click(sender, e);
+        }
     }
 }
